@@ -21,4 +21,6 @@ manta --force-devtools
 **Windows**
 
 ```sh
+# path to installed exe, for example:
+C:\Users\USERNAME\AppData\Local\Programs\Manta\Manta.exe --force-devtools
 ```
